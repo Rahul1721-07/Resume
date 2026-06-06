@@ -3,7 +3,9 @@ import { FaCog } from 'react-icons/fa';
 
 const ThemeCustomizer = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [activePreset, setActivePreset] = useState('blue');
+  const [activePreset, setActivePreset] = useState(() => {
+    return localStorage.getItem('theme-accent-preset') || 'blue';
+  });
 
   const presets = {
     blue: { primary: '#3b82f6', secondary: '#8b5cf6' },
@@ -11,11 +13,6 @@ const ThemeCustomizer = () => {
     amber: { primary: '#f59e0b', secondary: '#ef4444' },
     pink: { primary: '#ec4899', secondary: '#8b5cf6' }
   };
-
-  useEffect(() => {
-    const savedPreset = localStorage.getItem('theme-accent-preset') || 'blue';
-    applyPreset(savedPreset);
-  }, []);
 
   const applyPreset = (key) => {
     const preset = presets[key];
@@ -26,6 +23,15 @@ const ThemeCustomizer = () => {
       setActivePreset(key);
     }
   };
+
+  useEffect(() => {
+    const preset = presets[activePreset];
+    if (preset) {
+      document.documentElement.style.setProperty('--accent-blue', preset.primary);
+      document.documentElement.style.setProperty('--accent-purple', preset.secondary);
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   return (
     <>
