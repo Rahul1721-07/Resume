@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="shopGrad" x1="0" y1="0" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="250" fill="#0b0f19" />
+
+  <!-- E-commerce header -->
+  <rect x="0" y="0" width="400" height="45" fill="#0f172a" opacity="0.8" />
+  <text x="20" y="28" fill="#f8fafc" font-family="sans-serif" font-weight="bold" font-size="14">FLUID SHOP</text>
+  <rect x="280" y="12" width="60" height="20" rx="4" fill="#1e293b" />
+  <circle cx="370" cy="22" r="10" fill="url(#shopGrad)" />
+
+  <!-- Grid Layout -->
+  <!-- Product Card 1 -->
+  <rect x="20" y="65" width="105" height="150" rx="6" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="30" y="75" width="85" height="65" rx="4" fill="#334155" opacity="0.5" />
+  <!-- Abstract shoe shape -->
+  <path d="M 40 120 Q 60 90, 80 110 T 105 105 L 105 125 Z" fill="url(#shopGrad)" opacity="0.8" />
+  <rect x="30" y="150" width="60" height="6" rx="2" fill="#94a3b8" />
+  <rect x="30" y="162" width="40" height="6" rx="2" fill="#475569" />
+  <text x="30" y="195" fill="#f43f5e" font-family="sans-serif" font-weight="bold" font-size="12">$89.00</text>
+  <circle cx="100" cy="190" r="10" fill="#3b82f6" />
+
+  <!-- Product Card 2 -->
+  <rect x="145" y="65" width="105" height="150" rx="6" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="155" y="75" width="85" height="65" rx="4" fill="#334155" opacity="0.5" />
+  <!-- Abstract headphones shape -->
+  <circle cx="197" cy="105" r="20" fill="none" stroke="#10b981" stroke-width="4" />
+  <rect x="172" y="100" width="8" height="15" rx="2" fill="#10b981" />
+  <rect x="214" y="100" width="8" height="15" rx="2" fill="#10b981" />
+  <rect x="155" y="150" width="60" height="6" rx="2" fill="#94a3b8" />
+  <rect x="155" y="162" width="40" height="6" rx="2" fill="#475569" />
+  <text x="155" y="195" fill="#10b981" font-family="sans-serif" font-weight="bold" font-size="12">$120.00</text>
+  <circle cx="225" cy="190" r="10" fill="#3b82f6" />
+
+  <!-- Cart Checkout Card Mock -->
+  <rect x="270" y="65" width="110" height="150" rx="6" fill="#111827" stroke="#10b981" stroke-width="1" stroke-dasharray="2" />
+  <text x="280" y="85" fill="#94a3b8" font-family="sans-serif" font-size="10">Shopping Bag</text>
+  <line x1="280" y1="100" x2="360" y2="100" stroke="#334155" />
+  <rect x="280" y="112" width="50" height="6" rx="2" fill="#475569" />
+  <rect x="280" y="124" width="40" height="6" rx="2" fill="#475569" />
+  <text x="345" y="125" fill="#f8fafc" font-family="sans-serif" font-size="10">$209</text>
+  <rect x="280" y="170" width="90" height="25" rx="4" fill="url(#shopGrad)" />
+  <text x="303" y="186" fill="#f8fafc" font-family="sans-serif" font-size="10" font-weight="bold">Checkout</text>
+</svg>
