@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="250" fill="#0b0f19" />
+  
+  <!-- Grid Lines -->
+  <path d="M 0 50 L 400 50 M 0 100 L 400 100 M 0 150 L 400 150 M 0 200 L 400 200" stroke="#1e293b" stroke-width="1" />
+  <path d="M 80 0 L 80 250 M 160 0 L 160 250 M 240 0 L 240 250 M 320 0 L 320 250" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Sidebar Mock -->
+  <rect x="0" y="0" width="50" height="250" fill="#0f172a" opacity="0.8" />
+  <circle cx="25" cy="25" r="10" fill="url(#accentGrad)" />
+  <rect x="10" y="60" width="30" height="6" rx="2" fill="#38bdf8" />
+  <rect x="10" y="80" width="30" height="6" rx="2" fill="#475569" />
+  <rect x="10" y="100" width="30" height="6" rx="2" fill="#475569" />
+  <rect x="10" y="120" width="30" height="6" rx="2" fill="#475569" />
+
+  <!-- Top Bar Mock -->
+  <rect x="50" y="0" width="350" height="40" fill="#0f172a" opacity="0.8" />
+  <rect x="70" y="15" width="100" height="10" rx="3" fill="#334155" />
+  <circle cx="370" cy="20" r="10" fill="#e2e8f0" opacity="0.2" />
+
+  <!-- Cards -->
+  <!-- Stats Card 1 -->
+  <rect x="70" y="60" width="95" height="50" rx="6" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="80" y="70" width="50" height="6" rx="2" fill="#94a3b8" />
+  <text x="80" y="95" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="bold">$14,200</text>
+  <rect x="135" y="70" width="20" height="10" rx="2" fill="#10b981" opacity="0.2" />
+
+  <!-- Stats Card 2 -->
+  <rect x="180" y="60" width="95" height="50" rx="6" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="190" y="70" width="50" height="6" rx="2" fill="#94a3b8" />
+  <text x="190" y="95" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="bold">+82.4%</text>
+
+  <!-- Stats Card 3 -->
+  <rect x="290" y="60" width="95" height="50" rx="6" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  <rect x="300" y="70" width="50" height="6" rx="2" fill="#94a3b8" />
+  <text x="300" y="95" fill="#f8fafc" font-family="sans-serif" font-size="14" font-weight="bold">1,840</text>
+
+  <!-- Chart Card -->
+  <rect x="70" y="125" width="315" height="105" rx="6" fill="url(#cardGrad)" stroke="#334155" stroke-width="1" />
+  
+  <!-- Chart Line -->
+  <path d="M 85 210 Q 130 150, 180 180 T 280 140 T 370 155" fill="none" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round" />
+  <path d="M 85 210 Q 130 150, 180 180 T 280 140 T 370 155 L 370 220 L 85 220 Z" fill="url(#accentGrad)" opacity="0.1" />
+
+  <!-- Chart Dots -->
+  <circle cx="180" cy="180" r="4" fill="#3b82f6" stroke="#f8fafc" stroke-width="1.5" />
+  <circle cx="280" cy="140" r="4" fill="#8b5cf6" stroke="#f8fafc" stroke-width="1.5" />
+</svg>

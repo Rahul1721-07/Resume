@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="15" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="250" fill="#05050a" />
+
+  <!-- Animated-like Glow Backdrops -->
+  <circle cx="100" cy="180" r="60" fill="url(#glowGrad)" opacity="0.3" filter="url(#blur)" />
+  <circle cx="300" cy="70" r="70" fill="#3b82f6" opacity="0.2" filter="url(#blur)" />
+
+  <!-- Web Studio UI Details -->
+  <!-- Logo -->
+  <text x="25" y="35" fill="#f8fafc" font-family="sans-serif" font-weight="900" font-size="16" letter-spacing="2">AURA</text>
+
+  <!-- Menu Links -->
+  <rect x="290" y="23" width="30" height="4" rx="2" fill="#94a3b8" />
+  <rect x="290" y="31" width="30" height="4" rx="2" fill="#94a3b8" />
+
+  <!-- Creative Heading -->
+  <text x="25" y="100" fill="#f8fafc" font-family="Impact, sans-serif" font-size="36" letter-spacing="1">CRAFTING</text>
+  <text x="25" y="140" fill="#f8fafc" font-family="Impact, sans-serif" font-size="36" letter-spacing="1">DIGITAL</text>
+  <text x="25" y="180" fill="url(#glowGrad)" font-family="Impact, sans-serif" font-size="36" letter-spacing="1">SUBLIME</text>
+
+  <!-- Circle mesh or lines -->
+  <circle cx="300" cy="150" r="45" fill="none" stroke="#f8fafc" stroke-width="1.5" opacity="0.3" />
+  <circle cx="300" cy="150" r="30" fill="none" stroke="url(#glowGrad)" stroke-width="2" />
+  <circle cx="300" cy="150" r="15" fill="none" stroke="#3b82f6" stroke-width="1" opacity="0.5" />
+  <line x1="230" y1="150" x2="370" y2="150" stroke="#334155" stroke-dasharray="3" />
+  <line x1="300" y1="80" x2="300" y2="220" stroke="#334155" stroke-dasharray="3" />
+
+  <!-- Subtitle -->
+  <rect x="25" y="205" width="150" height="6" rx="2" fill="#94a3b8" opacity="0.5" />
+  <rect x="25" y="217" width="100" height="6" rx="2" fill="#94a3b8" opacity="0.3" />
+</svg>
